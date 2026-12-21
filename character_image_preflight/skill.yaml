@@ -1,0 +1,5 @@
+name: character_image_preflight
+title: Character Image and Video Preflight and Acceptance
+description: Verify each named existing character against official or user references before generating or editing an image or video segment and audit every character and the scene in the result before presenting it, for 生图, 改图 or 视频样片分段验收 with named anime or game characters, especially two or more characters, outfit or hairstyle fidelity, or a prompt the user asks to clean up, including 场景跑偏, 样片验收标准, 验收漏报, 参考图背景串入, 抢台词, 视频提示词口语直述, 角色换装, 穿别人衣服, 双马尾麻花辫, 搜索官图, 你搜索了吗, 不还原 and 提示词没写.
+category: Creation
+include_in_prompt: true

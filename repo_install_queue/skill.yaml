@@ -1,0 +1,5 @@
+name: repo_install_queue
+title: Install and Deploy Queued Repositories
+description: Install or deploy third-party skills, tools and services from links the user drops in, with whole-source triage, evidence-labeled skips, environment and login preflight, a visible queue, stage reporting and hardware-sized testing, for 装上, 部署, 排队装, 安装这个仓库 or 给二维码登录 requests, including 看看, 看看这个, 全安检确认, 为什么不安检, 跳过哪些, 重复技能实测替换, 安检实测, 安检摘增量, 管理器同步了吗, 打包技能给其他助手, 深读, 全深读, 吸收, 为什么不装, 为什么不整装, 管理器坏了, 说人话.
+category: Work and knowledge
+include_in_prompt: true
